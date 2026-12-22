@@ -1,0 +1,6 @@
+{
+  "name": "Снігова куля передбачень",
+  "description": "Інтерактивна казкова гра для учнів початкової школи: струси чарівну снігову кулю та відкрий 15 позитивних зимових передбачень.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
